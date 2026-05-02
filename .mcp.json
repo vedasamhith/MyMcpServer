@@ -1,0 +1,17 @@
+{
+  "inputs": [],
+  "servers": {
+    "MyMcpServerLocal": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "./MyMcpServer.csproj"
+      ],
+      "env": {
+        "WEATHER_CHOICES": "sunny,humid,freezing"
+      }
+    }
+  }
+}
